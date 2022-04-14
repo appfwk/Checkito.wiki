@@ -1,8 +1,6 @@
 # Checkito is REST API Testing tool for Testers and Developers.
 
-Goal is 
-
-
+The Goal is create tool which can be simply used by testers without programming skills. Tester can prepare test during programmer is implementing code (TDD).
 
 <img width="1157" alt="image" src="https://user-images.githubusercontent.com/80900600/163385128-06fe01f5-86fd-4ec4-9cd3-7f7575c8d9a8.png">
 
