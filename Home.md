@@ -24,6 +24,9 @@ You can compare Json by simple template with Regex support
 
 <img width="371" alt="image" src="https://user-images.githubusercontent.com/80900600/163385840-2bbe045f-7e77-4be6-b34b-7066bd092923.png">
 
+### Built-in Authentication
+
+<img width="117" alt="image" src="https://user-images.githubusercontent.com/80900600/163406536-312ffa31-1d80-4344-80f1-116b5d5a7008.png">
 
 
 ## Supported platforms
